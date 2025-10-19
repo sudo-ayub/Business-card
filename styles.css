@@ -1,0 +1,19 @@
+.card {
+    margin: 30px;
+    width: 400px;
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+    background-color: aquamarine;
+    border-bottom: 6px solid rebeccapurple;
+    
+}
+img {
+ 
+    width: 150px;
+}
+
+.info {
+    text-align: center;
+}
+
